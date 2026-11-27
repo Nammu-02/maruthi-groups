@@ -1,8 +1,9 @@
-
 const companyURL =
 "https://nammu-02.github.io/maruthi-groups/company.html";
 
 const qrContainer = document.getElementById("qrcode");
+
+qrContainer.innerHTML = "";
 
 new QRCode(qrContainer, {
     text: companyURL,
@@ -14,15 +15,12 @@ new QRCode(qrContainer, {
 });
 
 function downloadQR() {
-
     const canvas = qrContainer.querySelector("canvas");
 
     if (canvas) {
         const link = document.createElement("a");
-
         link.download = "MARUTHI-GROUPS-QR.png";
         link.href = canvas.toDataURL("image/png");
-
         link.click();
     }
 }
