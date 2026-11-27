@@ -1,5 +1,6 @@
 
-const companyURL = "http://127.0.0.1:5500/company.html";
+const companyURL =
+"https://nammu-02.github.io/maruthi-groups/company.html";
 
 const qrContainer = document.getElementById("qrcode");
 
